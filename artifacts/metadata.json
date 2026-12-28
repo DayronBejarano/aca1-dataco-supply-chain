@@ -1,0 +1,240 @@
+{
+  "num_cols": [
+    "Days for shipment (scheduled)",
+    "Order Item Discount",
+    "Order Item Discount Rate",
+    "Order Item Product Price",
+    "Order Item Profit Ratio",
+    "Order Item Quantity",
+    "Sales",
+    "Product Price",
+    "web_total_clicks",
+    "web_unique_ips",
+    "web_avg_hour",
+    "order_month",
+    "order_dayofweek",
+    "order_hour",
+    "is_weekend",
+    "discount_impact",
+    "is_high_demand_web"
+  ],
+  "cat_cols": [
+    "Type",
+    "Category Name",
+    "Customer Country",
+    "Customer Segment",
+    "Department Name",
+    "Market",
+    "Order Region",
+    "Shipping Mode"
+  ],
+  "num_defaults": {
+    "Days for shipment (scheduled)": 4.0,
+    "Order Item Discount": 14.0,
+    "Order Item Discount Rate": 0.100000001,
+    "Order Item Product Price": 59.99000168,
+    "Order Item Profit Ratio": 0.270000011,
+    "Order Item Quantity": 1.0,
+    "Sales": 199.9199982,
+    "Product Price": 59.99000168,
+    "web_total_clicks": 16186.0,
+    "web_unique_ips": 2428.0,
+    "web_avg_hour": 14.61075234737134,
+    "order_month": 6.0,
+    "order_dayofweek": 3.0,
+    "order_hour": 11.0,
+    "is_weekend": 0.0,
+    "discount_impact": 7.798699918449992,
+    "is_high_demand_web": 0.0
+  },
+  "num_ranges": {
+    "Days for shipment (scheduled)": {
+      "min": 0.0,
+      "max": 4.0
+    },
+    "Order Item Discount": {
+      "min": 0.0,
+      "max": 500.0
+    },
+    "Order Item Discount Rate": {
+      "min": 0.0,
+      "max": 0.25
+    },
+    "Order Item Product Price": {
+      "min": 9.989999771,
+      "max": 1999.98999
+    },
+    "Order Item Profit Ratio": {
+      "min": -2.75,
+      "max": 0.5
+    },
+    "Order Item Quantity": {
+      "min": 1.0,
+      "max": 5.0
+    },
+    "Sales": {
+      "min": 9.989999771,
+      "max": 1999.98999
+    },
+    "Product Price": {
+      "min": 9.989999771,
+      "max": 1999.98999
+    },
+    "web_total_clicks": {
+      "min": 0.0,
+      "max": 27878.0
+    },
+    "web_unique_ips": {
+      "min": 0.0,
+      "max": 2773.0
+    },
+    "web_avg_hour": {
+      "min": 13.84351145038168,
+      "max": 15.410118406889127
+    },
+    "order_month": {
+      "min": 1.0,
+      "max": 12.0
+    },
+    "order_dayofweek": {
+      "min": 0.0,
+      "max": 6.0
+    },
+    "order_hour": {
+      "min": 0.0,
+      "max": 23.0
+    },
+    "is_weekend": {
+      "min": 0.0,
+      "max": 1.0
+    },
+    "discount_impact": {
+      "min": 0.0,
+      "max": 499.9974975
+    },
+    "is_high_demand_web": {
+      "min": 0.0,
+      "max": 1.0
+    }
+  },
+  "cat_options": {
+    "Type": [
+      "CASH",
+      "DEBIT",
+      "PAYMENT",
+      "TRANSFER"
+    ],
+    "Category Name": [
+      "Accessories",
+      "As Seen on  TV!",
+      "Baby ",
+      "Baseball & Softball",
+      "Basketball",
+      "Books ",
+      "Boxing & MMA",
+      "CDs ",
+      "Cameras ",
+      "Camping & Hiking",
+      "Cardio Equipment",
+      "Children's Clothing",
+      "Cleats",
+      "Computers",
+      "Consumer Electronics",
+      "Crafts",
+      "DVDs",
+      "Electronics",
+      "Fishing",
+      "Fitness Accessories",
+      "Garden",
+      "Girls' Apparel",
+      "Golf Apparel",
+      "Golf Bags & Carts",
+      "Golf Balls",
+      "Golf Gloves",
+      "Golf Shoes",
+      "Health and Beauty",
+      "Hockey",
+      "Hunting & Shooting",
+      "Indoor/Outdoor Games",
+      "Kids' Golf Clubs",
+      "Lacrosse",
+      "Men's Clothing",
+      "Men's Footwear",
+      "Men's Golf Clubs",
+      "Music",
+      "Pet Supplies",
+      "Shop By Sport",
+      "Soccer",
+      "Sporting Goods",
+      "Strength Training",
+      "Tennis & Racquet",
+      "Toys",
+      "Trade-In",
+      "Video Games",
+      "Water Sports",
+      "Women's Apparel",
+      "Women's Clothing",
+      "Women's Golf Clubs"
+    ],
+    "Customer Country": [
+      "EE. UU.",
+      "Puerto Rico"
+    ],
+    "Customer Segment": [
+      "Consumer",
+      "Corporate",
+      "Home Office"
+    ],
+    "Department Name": [
+      "Apparel",
+      "Book Shop",
+      "Discs Shop",
+      "Fan Shop",
+      "Fitness",
+      "Footwear",
+      "Golf",
+      "Health and Beauty ",
+      "Outdoors",
+      "Pet Shop",
+      "Technology"
+    ],
+    "Market": [
+      "Africa",
+      "Europe",
+      "LATAM",
+      "Pacific Asia",
+      "USCA"
+    ],
+    "Order Region": [
+      "Canada",
+      "Caribbean",
+      "Central Africa",
+      "Central America",
+      "Central Asia",
+      "East Africa",
+      "East of USA",
+      "Eastern Asia",
+      "Eastern Europe",
+      "North Africa",
+      "Northern Europe",
+      "Oceania",
+      "South America",
+      "South Asia",
+      "South of  USA ",
+      "Southeast Asia",
+      "Southern Africa",
+      "Southern Europe",
+      "US Center ",
+      "West Africa",
+      "West Asia",
+      "West of USA ",
+      "Western Europe"
+    ],
+    "Shipping Mode": [
+      "First Class",
+      "Same Day",
+      "Second Class",
+      "Standard Class"
+    ]
+  }
+}
