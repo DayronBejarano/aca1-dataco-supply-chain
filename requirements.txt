@@ -1,8 +1,11 @@
-streamlit>=1.38.0
-pandas>=2.2.0
-numpy>=1.26.4,<2.1.0
-scikit-learn>=1.5.0
-lightgbm>=4.5.0
-tensorflow-cpu>=2.16.0
-joblib>=1.4.0
-plotly>=5.22.0
+import sklearn, numpy, pandas, lightgbm, joblib, tensorflow, keras
+
+print(f"streamlit>=1.38.0")
+print(f"plotly>=5.22.0")
+print(f"scikit-learn=={sklearn.__version__}")
+print(f"numpy=={numpy.__version__}")
+print(f"pandas=={pandas.__version__}")
+print(f"lightgbm=={lightgbm.__version__}")
+print(f"joblib=={joblib.__version__}")
+print(f"tensorflow-cpu=={tensorflow.__version__}")
+print(f"keras=={keras.__version__}")
